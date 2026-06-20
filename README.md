@@ -78,7 +78,7 @@ id:646 person 0.36
 id:667 motorcycle 0.54
 ```
 Where `id` is the tracking ID, followed by the object class and confidence score.
-output.mp4
+
 
 ## Known Limitations
 
