@@ -97,3 +97,11 @@ Where `id` is the tracking ID, followed by the object class and confidence score
 ## Author
 
 Muhammad Kaif — BS Artificial Intelligence student, CodeAlpha Internship
+## Demo Output
+
+https://github.com/user-attachments/assets/ae7a5f83-10a6-4b8d-b8f1-f5960b4b7f46
+
+
+
+
+
